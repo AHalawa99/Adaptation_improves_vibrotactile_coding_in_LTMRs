@@ -1,0 +1,8 @@
+Each of these objects represents a neurons firing rate responses to all 30 second stimuli presented. 
+
+These are Spikedata objects (see the MATALB source code)
+
+neurons.mat is an array of all 26 spikedata objects. Almost all my scripts start by loading neurons.mat
+
+While Spikedata objects are initialized/constructed using the excel sheets in DataExcel, I have already initalized each neuron and saved the Spikedata object as a .mat file. 
+The methods of this object cover almost all computations done for the paper. 
