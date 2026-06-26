@@ -1,12 +1,1 @@
 This is the code used to generate the paper: "Adaptation in somatosensory afferents improves rate and temporal coding of vibrotactile stimulus features" by Adel Halawa, Christopher Dedek, Laura Medlock, Dhekra Al-Basha, Stéphanie Ratté1, and Steven A Prescott
-
-
-All the source code for loading the neuron objects, and the base methods, are in the MATLAB_SourceCode folder
-
-Then, scripts in MATALB-scripts generate the penultimate analysis objects.
-
-Then the figures and ML-based analysis is done on python, starting by loading the penultimate matlab analysis objects. The objects corresponding to each figure are found in the same folder as the python notebook for that figure. 
-
-Every folder has an additional README file if there are more questions. 
-
-Please feel free to email me: adel.halawa@mail.mcgill.ca
